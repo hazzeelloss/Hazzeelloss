@@ -1,7 +1,7 @@
 <p align="center">
-  $\small\textcolor{#461d09}{\textsf{mainly}}$
-  $\small\textcolor{#672200}{\textsf{dni or dniuf,}}$
-  $\small\textcolor{#93760e}{\textsf{comfort sleep.}}$
+  $\small\textcolor{#3f3d59}{\textsf{mainly}}$
+  $\small\textcolor{#593d45}{\textsf{dni or dniuf,}}$
+  $\small\textcolor{#7b2828}{\textsf{comfort sleep.}}$
 
 
 
